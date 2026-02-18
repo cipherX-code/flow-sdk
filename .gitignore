@@ -1,0 +1,1 @@
+node_modules/\ndist/\n*.js\n*.d.ts\n*.map\n!tsconfig.json
